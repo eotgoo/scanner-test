@@ -15,7 +15,7 @@
 //   const MyApp({super.key});
 
 //   @override
-//   Widget build(BuildContext context) {
+//   Widget build(BuildContextgit  context) {
 //     return MaterialApp(
 //       title: 'Flutter OCR Scanner',
 //       theme: ThemeData(primarySwatch: Colors.blue, useMaterial3: true),
